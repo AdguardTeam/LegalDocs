@@ -1,7 +1,7 @@
 
 # AdGuard DNS for Android Privacy Notice
 
-*November 16, 2026*
+*November 30, 2026*
 
 ---
 
@@ -17,9 +17,9 @@ Here we describe all cases when and what data is sent to our server, so you can 
 
 ### EULA screen
 
-When you first launch the app, you are presented with the End User License Agreement (EULA) and the applicable privacy information. This screen explains the terms and conditions of using AdGuard DNS and allows you to review and accept them before proceeding.
+When you first launch the app, you are presented with the End User License Agreement (EULA) and the applicable privacy information. This screen explains the terms and conditions of using AdGuard DNS for Android and allows you to review and accept them before proceeding.
 
-No personal data or device information is transmitted to AdGuard's servers before you accept the EULA.
+No personal data or device information is transmitted to AdGuard’s servers before you accept the EULA.
 
 **Why we need this information:** Your acceptance confirms that you have reviewed and agreed to the terms governing your use of the app.
 
@@ -27,7 +27,7 @@ No personal data or device information is transmitted to AdGuard's servers befor
 
 When you connect a device to AdGuard DNS, the app validates your Setup ID with our backend. If the Setup ID is valid, the app can create a new device or connect the current device to your AdGuard DNS configuration.
 
-During this process, the app communicates with AdGuard's servers and sends the information required to validate the Setup ID and register or connect the device.
+During this process, the app communicates with AdGuard’s servers and sends the information required to validate the Setup ID and register or connect the device.
 
 This may include:
 
@@ -38,7 +38,7 @@ This may include:
 
 ### Device status check
 
-The app periodically communicates with AdGuard's servers to check the status of your connected device and retrieve the information required to maintain its DNS configuration.
+The app periodically communicates with AdGuard’s servers to check the status of your connected device and retrieve the information required to maintain its DNS configuration.
 
 During this process, the following information may be transmitted:
 
@@ -51,11 +51,11 @@ During this process, the following information may be transmitted:
 
 ### DNS queries
 
-When you use AdGuard DNS through the app, your device sends DNS queries to the DNS server configured for your connection.
+When you use AdGuard DNS for Android, your device sends DNS queries to the DNS server configured for your connection.
 
 Depending on your device and connection settings, DNS traffic may be handled in different ways:
 
-- Through the operating system's native DNS-over-HTTPS (DoH) or DNS-over-TLS (DoT) support.
+- Through the operating system’s native DNS-over-HTTPS (DoH) or DNS-over-TLS (DoT) support.
 - Through a local proxy or VPN connection established by the app.
 
 DNS queries are forwarded to the configured DNS resolver, which processes them according to your AdGuard DNS settings and filtering rules.
@@ -68,31 +68,39 @@ You can optionally enable the collection of technical and interaction data to he
 
 This feature is disabled by default. If you choose to enable it, the app may send us technical information and interaction events, such as a temporary visitor ID, which is retained for no longer than 24 hours.
 
+The information we collect about you depends on how you interact with our application. It may include:
+
+- App identifier & language
+- Device model, OS/app versions
+- App settings
+
 This data does not include your Setup ID, Device ID, IP address, email address, or Wi-Fi network name (SSID).
 
-You can enable or disable this option at any time in **Settings → Help improve AdGuard DNS**.
+Providing this information is entirely optional. You can enable or disable this option at any time in *Settings* → *Help improve AdGuard DNS*.
 
 **Why we need this information:** We use aggregated technical and interaction data to understand how users interact with the app, identify usability issues, and improve its performance and features.
-
-Providing this information is entirely optional. It is collected only if you explicitly enable the corresponding setting.
 
 ### Local logs
 
 The app may generate technical logs to help diagnose connection issues and other technical problems.
 
-When verbose logging is enabled, the app records more detailed diagnostic information about its operation. These logs are stored locally on your device.
+When verbose logging is enabled, the app records more detailed information about its operation for diagnostic purposes. These logs are stored locally on your device and are not sent to AdGuard automatically. To share them with us, you must explicitly tap *Export logs and system information* in *Settings*.
 
-You can export the logs and share them with our support team if you need assistance.
+If you need assistance, you can export the logs and share them with our support team. In this case, AdGuard will have access to the information you choose to share, which may include:
 
-**Why we need this information:** Local logs help diagnose technical issues, investigate unexpected behavior, and provide support when something does not work as expected.
+- Log file contents
+- Your email address
+- App version
+
+*Why we need this information:* Local logs help diagnose technical issues, investigate unexpected behavior, and provide support when something does not work as expected.
 
 ### Usage data (telemetry)
 
-AdGuard DNS offers you the option of sharing anonymized usage data with us to help improve our service. This option is disabled by default and is only enabled with your consent. If enabled, we may process data related to your interaction with the app interface and technical events.
+AdGuard DNS for Android offers you the option of sharing anonymized usage data with us to help improve our service. This option is disabled by default and is only enabled with your consent. If enabled, we may process data related to your interaction with the app interface and technical events.
 
-You can withdraw your consent at any time in **Settings** → **Help improve AdGuard DNS**.
+You can withdraw your consent at any time in *Settings* → *Help improve AdGuard DNS*.
 
-We do not intend to collect personal data such as email addresses, DNS queries, or browsing history through this functionality. The data processed is limited to technical and diagnostic information, may include device-related data or system-generated identifiers, and is not used to identify you.
+We do not intend to collect personal data such as email addresses, DNS queries, or browsing history through this functionality. The data processed is limited to technical and diagnostic information. It may include device type or system-generated identifiers such as app and OS version, and is not used to identify you.
 
 We use this data solely for internal analytics, diagnostics, and product improvement. We do not use third-party analytics, do not sell this data, and do not use it for advertising or tracking. Where required by applicable law, we process this data on the basis of your consent.
 
@@ -100,7 +108,7 @@ We retain this data for no longer than 30 days, unless a longer retention period
 
 ### Crash reports
 
-AdGuard DNS offers you the option of sharing crash reports with us to help improve our service. This option is disabled by default and is only enabled with your consent.
+AdGuard DNS for Android offers you the option of sharing crash reports with us to help improve our service. This option is disabled by default and is only enabled with your consent.
 
 If you enable this feature, crash reports may include:
 
@@ -113,4 +121,4 @@ You can enable or disable automatic crash reporting in *Settings* → *Help impr
 
 Crash reports are retained for 30 days. We do not share this information with third parties.
 
-**Why we need this information:** Crash reports help us identify the causes of unexpected errors, diagnose technical problems, and improve the app's stability and reliability.
+**Why we need this information:** Crash reports help us identify the causes of unexpected errors, diagnose technical problems, and improve the app’s stability and reliability.

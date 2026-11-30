@@ -100,7 +100,7 @@ AdGuard DNS for iOS offers you the option of sharing anonymized usage data with 
 
 You can withdraw your consent at any time in *Settings* → *Help improve AdGuard DNS*.
 
-We do not intend to collect personal data such as email addresses, DNS queries, or browsing history through this functionality. The data processed is limited to technical and diagnostic information. It may include device type or system-generated identifiers, and is not used to identify you.
+We do not intend to collect personal data such as email addresses, DNS queries, or browsing history through this functionality. The data processed is limited to technical and diagnostic information. It may include device type or system-generated identifiers such as app and OS version, and is not used to identify you.
 
 We use this data solely for internal analytics, diagnostics, and product improvement. We do not use third-party analytics, do not sell this data, and do not use it for advertising or tracking. Where required by applicable law, we process this data on the basis of your consent.
 
