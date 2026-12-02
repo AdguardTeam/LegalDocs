@@ -1,7 +1,7 @@
 
 # AdGuard DNS Privacy Policy
 
-*April 27, 2026*
+*December 2, 2026*
 
 ## Summary
 
@@ -59,13 +59,6 @@ We do not collect anything about the user specifically, except where necessary t
 
 All this data that we process is not shared with any third parties. It is used solely for internal purposes such as performance analytics. The only information we may share is derivative information, i.e., lists of domains that our servers recognize as advertising, tracking, or malicious.
 
-## When you are using our apps
-
-When you choose to use the AdGuard DNS apps, you provide us your data. This information, which we must process to ensure the full functionality of the apps, depends on the operating system for which the software is designed and is listed as follows:
-
-- AdGuard DNS for Android: [adguard-dns.io/privacy/android.html](https://adguard-dns.io/privacy/android.html)
-- AdGuard DNS for iOS: [adguard-dns.io/privacy/ios.html](https://adguard-dns.io/privacy/ios.html)
-
 ## When you are using our website
 
 **Account registration.** We process your email address and a hash of the password you use for authorization. That ensures that you can retrieve your password if needed.
@@ -107,6 +100,14 @@ We process the following data to enable you to use private AdGuard DNS:
 - The email address you used to create your account.
 
 - We store logs of DNS queries from connected devices in order to display it to you on the AdGuard DNS dashboard. Logs contain status and content of requests, names of companies who own the requested resources, names of connected devices, date of requests. Additionally, we will log anonymized IP addresses (limited to subnet) of connected devices from which incoming DNS requests are received, when this option is enabled by you. Users may opt to disable logging via the account settings. The log is only stored for a limited period of time which can also be configured via the account settings.
+
+## Privacy Notices for AdGuard DNS apps and CLI
+
+This Privacy Policy describes how we process data when you use AdGuard DNS as a service. What the AdGuard DNS apps and AdGuard DNS CLI process on your device, and when, is described in separate Privacy Notices:
+
+- [AdGuard DNS for iOS](https://adguard-dns.io/privacy/ios.html)
+- [AdGuard DNS for Android](https://adguard-dns.io/privacy/android.html)
+- [AdGuard DNS CLI](https://adguard-dns.io/privacy/dns-cli.html)
 
 ## What legal bases we use to process your Personal Data
 
