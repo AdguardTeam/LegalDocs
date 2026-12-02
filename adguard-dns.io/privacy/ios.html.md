@@ -1,7 +1,7 @@
 
 # AdGuard DNS for iOS Privacy Notice
 
-*November 13, 2026*
+*November 30, 2026*
 
 ---
 
