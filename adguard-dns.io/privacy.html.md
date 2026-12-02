@@ -1,7 +1,7 @@
 
 # AdGuard DNS Privacy Policy
 
-*April 27, 2026*
+*November 30, 2026*
 
 ## Summary
 
