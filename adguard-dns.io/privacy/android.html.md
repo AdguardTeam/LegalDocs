@@ -81,7 +81,7 @@ Logs remain stored locally on your device. Exported logs may be retained by AdGu
 
 AdGuard DNS for Android may offer you the option of sharing technical usage data and crash reports with us to help improve our service.
 
-This option is disabled by default and is enabled only with your consent. You can withdraw your consent at any time by turning off the toggle in Settings → Help improve AdGuard DNS. We do not collect personal data such as email addresses, DNS queries, or browsing history through this functionality, and we do not use this data to identify or track you.
+This option is disabled by default and is enabled only with your consent. You can withdraw your consent at any time by turning off the toggle in *Settings* → *Help improve AdGuard DNS*. We do not collect personal data such as email addresses, DNS queries, or browsing history through this functionality, and we do not use this data to identify or track you.
 
 If enabled, we may process:
 
