@@ -3,6 +3,8 @@
 
 - [eula.html.md](eula.html.md) - AdGuard DNS End-User License Agreement.
 - [privacy.html.md](privacy.html.md) - AdGuard DNS Privacy Policy.
+- [privacy/android.html.md](privacy/android.html.md) - AdGuard DNS for Android Privacy Notice.
+- [privacy/ios.html.md](privacy/ios.html.md) - AdGuard DNS for iOS Privacy Notice.
 - [privacy/dns-cli.html.md](privacy/dns-cli.html.md) - AdGuard DNS CLI Privacy Notice.
 
 ## List of documents in the footer
